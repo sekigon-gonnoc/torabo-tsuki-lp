@@ -14,8 +14,8 @@ torabo-tsuki LP（トラボ付きLP）はトラックボール付きの無線分
 |Sサイズ, 右25mmボール, ケースなし|Sサイズ, 右25mmボール, ケースなし|
 |![](img/torabo-tsuki-lp-s-19.JPG)|![](img/torabo-tsuki-lp-s-19-side.JPG)|
 |Sサイズ, 右19mmボール, ケースなし|Sサイズ, 右19mmボール, ケースなし|
-|![](img/torabo-tsuki-lp-m-19.JPG)||
-|Mサイズ, 右19mmボール, ケースなし||
+|![](img/torabo-tsuki-lp-m-19.JPG)|![](img/torabo-tsuki-lp-ms.jpg)|
+|Mサイズ, 右19mmボール, ケースなし|MSサイズ, 左高分解能ダイヤル, 右19mmボール, アルミシンプルケース|
 |![](img/torabo-tsuki-lp-l-25.jpg)|![](img/simple-case.jpg)|
 |Lサイズ, 右25mmボール, ケースなし|Lサイズ, シンプルケース|
 |![](img/torabo-tsuki-l-tenting.jpg)|![](img/torabo-tsuki-lp-xs.jpg)|
